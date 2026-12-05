@@ -33,6 +33,7 @@ A collection of LeetCode questions I'll be solving - Created using [LeetHub v2](
 | [1071-greatest-common-divisor-of-strings](https://github.com/Rashi-Karule/LEETZ/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/Rashi-Karule/LEETZ/tree/master/1768-merge-strings-alternately) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Rashi-Karule/LEETZ/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Rashi-Karule/LEETZ/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rashi-Karule/LEETZ/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
@@ -182,6 +183,7 @@ A collection of LeetCode questions I'll be solving - Created using [LeetHub v2](
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Rashi-Karule/LEETZ/tree/master/0020-valid-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Rashi-Karule/LEETZ/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Two Pointers
 |  |
 | ------- |
@@ -230,6 +232,7 @@ A collection of LeetCode questions I'll be solving - Created using [LeetHub v2](
 | [0054-spiral-matrix](https://github.com/Rashi-Karule/LEETZ/tree/master/0054-spiral-matrix) |
 | [1920-build-array-from-permutation](https://github.com/Rashi-Karule/LEETZ/tree/master/1920-build-array-from-permutation) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Rashi-Karule/LEETZ/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Rashi-Karule/LEETZ/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Number Theory
 |  |
 | ------- |
